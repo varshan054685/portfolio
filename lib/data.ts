@@ -158,7 +158,7 @@ export const projects: Project[] = [
   },
   {
     id: 3,
-    title: 'DataMind AI',
+    title: 'Helix AI',
     category: 'AI / Full-Stack',
     description: 'AI-powered Data Science Operating System for automated dataset profiling, explainable EDA, and ML model building.',
     longDescription: 'An enterprise-grade Data Science Operating System pairing a Next.js 14 frontend with a Python FastAPI data & AI backend. Features automated dataset profiling, explainable exploratory data analysis, signal discovery scans with leakage detection, and automated ML model training reaching >97% accuracy.',
