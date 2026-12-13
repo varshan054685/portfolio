@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f3f2ec"/>
+  <path d="M740 0v630M880 0v630M1020 0v630M0 170h1200M0 310h1200M0 450h1200" stroke="#d8d9d0" stroke-width="1"/>
+  <rect x="84" y="84" width="58" height="58" rx="29" fill="#315844"/>
+  <text x="113" y="121" text-anchor="middle" fill="#f3f2ec" font-family="Georgia,serif" font-size="21">VK</text>
+  <text x="84" y="238" fill="#65716a" font-family="monospace" font-size="17" letter-spacing="4">AI ENGINEER / COIMBATORE, INDIA</text>
+  <text x="80" y="355" fill="#18221d" font-family="Georgia,serif" font-size="92">Varshan K</text>
+  <text x="84" y="425" fill="#315844" font-family="Georgia,serif" font-size="42">Applied AI · Agent systems · Software</text>
+  <text x="84" y="548" fill="#65716a" font-family="monospace" font-size="16" letter-spacing="3">VARSHAN-PORTFOLIO.VERCEL.APP</text>
+  <circle cx="1012" cy="290" r="92" fill="none" stroke="#315844" stroke-width="2"/>
+  <circle cx="1012" cy="290" r="53" fill="#315844"/>
+  <path d="M1012 160v-42M1142 290h-42M1012 420v-42M882 290h42M921 199l-30-30M1103 381l30 30M1103 199l30-30M921 381l-30 30" stroke="#315844" stroke-width="2"/>
+  <text x="1012" y="298" fill="#f3f2ec" text-anchor="middle" font-family="monospace" font-size="13">AI</text>
+</svg>
