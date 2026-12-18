@@ -319,7 +319,7 @@ export default function ContactPage({ scrollProgress }: ContactPageProps) {
                     className="mt-24 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-white/20 text-xs"
                 >
                     <span>© {new Date().getFullYear()} {personalData.name}. Crafted with precision.</span>
-                    <span className="font-mono">Full Stack Developer · Coimbatore, India</span>
+                    <span className="font-mono">Full Stack & AI Engineer · Coimbatore, India</span>
                 </motion.div>
             </div>
         </section>

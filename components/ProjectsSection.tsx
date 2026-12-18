@@ -62,7 +62,7 @@ export default function ProjectsSection() {
                         Built <span className="gradient-text">with intent</span>
                     </h2>
                     <p className="text-white/40 text-lg max-w-xl">
-                        A selection of projects that pushed me forward — technically and creatively.
+                        Full stack applications, AI experiments, and data tools built to solve practical problems.
                     </p>
                 </motion.div>
 

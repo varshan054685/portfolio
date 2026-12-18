@@ -3,22 +3,22 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { personalData } from '@/lib/data';
-import { Code2, Palette, Lightbulb, Heart } from 'lucide-react';
+import { Code2, BrainCircuit, Lightbulb, Heart } from 'lucide-react';
 
 const highlights = [
-    { icon: Code2, title: 'Clean Code', description: 'Maintainable, efficient, and well-documented code that scales.' },
-    { icon: Palette, title: 'Modern Design', description: 'Beautiful, responsive interfaces built with user experience first.' },
-    { icon: Lightbulb, title: 'Problem Solver', description: 'Finding creative solutions to complex engineering challenges.' },
-    { icon: Heart, title: 'User Focused', description: 'Building with empathy — because software is ultimately for people.' },
+    { icon: Code2, title: 'Full Stack', description: 'Building responsive interfaces, APIs, and database-backed applications.' },
+    { icon: BrainCircuit, title: 'Applied AI', description: 'Creating AI and data workflows that solve practical problems.' },
+    { icon: Lightbulb, title: 'Problem Solver', description: 'Turning complex requirements into useful software.' },
+    { icon: Heart, title: 'User Focused', description: 'Designing clear, approachable experiences around real needs.' },
 ];
 
 const words = [
     "I'm a",
-    'Full-Stack Developer',
-    '& Data Engineer',
-    'passionate about building',
-    'scalable architectures',
-    'and interactive web apps.',
+    'Full Stack Developer',
+    '& AI Engineer',
+    'building practical products',
+    'from web applications',
+    'to AI-powered tools.',
 ];
 
 export default function AboutSection() {
@@ -59,9 +59,9 @@ export default function AboutSection() {
                                     initial={{ opacity: 0, y: 30, filter: 'blur(8px)' }}
                                     animate={isInView ? { opacity: 1, y: 0, filter: 'blur(0px)' } : {}}
                                     transition={{ duration: 0.6, delay: i * 0.12, ease: [0.22, 1, 0.36, 1] }}
-                                    className={`inline-block mr-3 mb-1 ${word === 'Full-Stack Developer' || word === '& Data Engineer'
+                                    className={`inline-block mr-3 mb-1 ${word === 'Full Stack Developer' || word === '& AI Engineer'
                                             ? 'gradient-text'
-                                            : word === 'scalable architectures'
+                                                : word === 'AI-powered tools.'
                                                 ? 'text-purple-400'
                                                 : 'text-white'
                                         }`}
@@ -73,8 +73,8 @@ export default function AboutSection() {
 
                         {/* Bio lines */}
                         {[
-                            'B.Com IT graduate with hands-on expertise in full-stack web development (MERN & PERN stacks), Python, and relational/NoSQL database systems.',
-                            'Experienced in building automated ETL pipelines, data warehouses, and AI-powered conversational chatbots.',
+                            'B.Com Information Technology graduate building end-to-end applications with React, Next.js, TypeScript, Python, and relational or NoSQL databases.',
+                            'My projects include an AI data science platform, AI-assisted finance tools, a conversational chatbot, and desktop applications for scheduling and inventory workflows.',
                         ].map((line, i) => (
                             <motion.p
                                 key={i}
@@ -97,9 +97,9 @@ export default function AboutSection() {
                             className="flex gap-8 mt-10"
                         >
                             {[
-                                { value: '6+', label: 'Key Projects' },
+                                { value: '6', label: 'Projects' },
                                 { value: '1st', label: 'Hackathon Winner' },
-                                { value: '15+', label: 'Technologies' },
+                                { value: '25+', label: 'Technologies' },
                             ].map((s) => (
                                 <div key={s.label}>
                                     <div className="text-3xl font-bold gradient-text">{s.value}</div>

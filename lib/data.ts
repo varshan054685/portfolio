@@ -1,8 +1,8 @@
 export const personalData = {
   name: 'Varshan K',
-  title: 'Full-Stack Developer • Python • SQL • Data Engineering',
-  tagline: 'Engineering scalable MERN & PERN applications, ETL pipelines, and data architectures',
-  description: 'B.Com Information Technology graduate with hands-on expertise in full-stack web development, Python, and relational/NoSQL database systems. Proficient in engineering scalable applications across the MERN and PERN stacks, alongside crafting data-focused architectures with Pandas, NumPy, and SQL. Proactive collaborator with strong experience across academic projects and hackathons. Eager to leverage strong problem-solving capabilities in an entry-level Full-Stack Developer, Software Developer, or Data Engineer role.',
+  title: 'Full Stack Developer • AI Engineer',
+  tagline: 'Building end-to-end web products and practical AI-powered tools.',
+  description: 'Full Stack Developer and AI Engineer focused on building useful products from interface to backend. I work with React, Next.js, TypeScript, Python, APIs, and databases to create responsive applications, data workflows, and AI-enabled experiences. A B.Com Information Technology graduate, I enjoy turning real problems into complete, usable software.',
   location: 'Coimbatore, Tamil Nadu – 641668',
   email: 'varshanrio05@gmail.com',
   phone: '+91 9626949995',
@@ -10,17 +10,17 @@ export const personalData = {
   github: 'https://github.com/varshan054685',
   instagram: 'https://instagram.com/im_luffy_56',
   whatsapp: 'https://wa.me/919626949995',
-  resumeLink: '/Varshan_Resume.pdf',
+  resumeLink: '/Varshan%20K%20resume.pdf',
   portfolioLink: 'https://varshan-portfolio.vercel.app',
 };
 
 export const areasOfFocus = [
-  'Full-Stack Development',
-  'Data Engineering',
-  'ETL Pipelines',
-  'SQL & Relational DBs',
-  'AI Integration',
-  'Responsive UI/UX',
+  'Full Stack Development',
+  'AI-Powered Applications',
+  'Frontend & Backend APIs',
+  'Python & Data Workflows',
+  'SQL & NoSQL Databases',
+  'Responsive Product Design',
 ];
 
 export const skills = {
@@ -62,7 +62,7 @@ export const skills = {
       ],
     },
     {
-      title: 'Data & Analytics',
+      title: 'AI, Data & Analytics',
       skills: [
         { name: 'Pandas', icon: '/icons/skills/Pandas.svg', color: '#150458', description: 'Data extraction, transformation, anomaly filtering, and vectorized processing.' },
         { name: 'NumPy', icon: '/icons/skills/numpy.svg', color: '#013243', description: 'High-performance numerical computing and array data operations.' },
@@ -130,32 +130,6 @@ export interface Project {
 }
 
 export const projects: Project[] = [
-  {
-    id: 1,
-    title: 'Sales Data ETL Pipeline',
-    category: 'Data Engineering',
-    description: 'Automated ETL pipeline extracting raw sales records, transforming anomalies, and staging clean datasets.',
-    longDescription: 'Designed and implemented an automated ETL pipeline extracting raw sales records, transforming data anomalies, and staging clean datasets. Leveraged Pandas and NumPy for vectorised processing, structuring schema-validated tables for analytical queries and dashboards.',
-    image: '/images/sales-etl.jpg',
-    tech: ['Python', 'Pandas', 'NumPy', 'PostgreSQL', 'ETL Pipelines'],
-    github: 'https://github.com/varshan054685',
-    live: null,
-    download: null,
-    featured: true,
-  },
-  {
-    id: 2,
-    title: 'E-Commerce Data Warehouse',
-    category: 'Data Engineering',
-    description: 'Relational database schemas organizing multi-dimensional customer, product, transaction, and order records.',
-    longDescription: 'Architected relational database schemas organizing multi-dimensional customer, product, transaction, and order records. Formulated optimized SQL analytical queries and built data ingestion scripts in Python for seamless analytics.',
-    image: '/images/data-warehouse.jpg',
-    tech: ['Python', 'SQL', 'PostgreSQL', 'Data Warehousing'],
-    github: 'https://github.com/varshan054685',
-    live: null,
-    download: null,
-    featured: true,
-  },
   {
     id: 3,
     title: 'Helix AI',

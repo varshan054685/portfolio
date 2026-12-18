@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { personalData } from '@/lib/data';
-import { Code2, Palette, Lightbulb, Heart } from 'lucide-react';
+import { Code2, BrainCircuit, Lightbulb, Heart } from 'lucide-react';
 
 interface AboutProps {
   isDark: boolean;
@@ -11,23 +11,23 @@ interface AboutProps {
 const highlights = [
   {
     icon: Code2,
-    title: 'Clean Code',
-    description: 'Writing maintainable, efficient, and well-documented code',
+    title: 'End-to-End Builds',
+    description: 'Taking products from responsive interfaces through APIs and data storage',
   },
   {
-    icon: Palette,
-    title: 'Modern Design',
-    description: 'Creating beautiful, responsive, and user-friendly interfaces',
+      icon: BrainCircuit,
+    title: 'AI in Practice',
+    description: 'Applying Python and machine learning to useful product workflows',
   },
   {
     icon: Lightbulb,
-    title: 'Problem Solver',
-    description: 'Finding creative solutions to complex challenges',
+    title: 'Thoughtful Engineering',
+    description: 'Connecting reliable backend systems with clear user experiences',
   },
   {
     icon: Heart,
-    title: 'User Focused',
-    description: 'Building with empathy and user experience in mind',
+    title: 'Always Learning',
+    description: 'Exploring better ways to build full stack and AI-powered software',
   },
 ];
 
@@ -90,14 +90,14 @@ export default function About({ isDark }: AboutProps) {
                 animate={{ y: [0, -8, 0] }}
                 transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
               >
-                💻 Developer
+                Full Stack
               </motion.div>
               <motion.div
                 className={`absolute bottom-0 left-4 px-4 py-2 rounded-full text-sm font-medium ${isDark ? 'glass-dark' : 'glass bg-white/80'} text-purple-400`}
                 animate={{ y: [0, 8, 0] }}
                 transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
               >
-                🎨 Designer
+                AI Engineer
               </motion.div>
             </div>
           </motion.div>
@@ -111,13 +111,13 @@ export default function About({ isDark }: AboutProps) {
           >
             <div className={`space-y-6 text-lg ${isDark ? 'text-white/70' : 'text-gray-600'}`}>
               <p>
-                I&apos;m a <span className="text-cyan-400 font-medium">Full Stack Developer</span> with a passion for front-end development and creating user-friendly web experiences. My approach to development combines technical skills with empathy and collaboration.
+                I&apos;m a <span className="text-cyan-400 font-medium">Full Stack Developer and AI Engineer</span> who builds complete, practical software—from polished interfaces and APIs to data-driven and AI-enabled features.
               </p>
               <p>
-                I believe in creating <span className="text-purple-400 font-medium">simple, human-centered designs</span> that solve real problems. I&apos;m eager to contribute to ethical projects that make a positive impact on people&apos;s lives.
+                I work across <span className="text-purple-400 font-medium">React, Next.js, TypeScript, Python, and databases</span>, connecting each part into products that are useful and easy to work with. My projects include an AI data science platform, an AI-assisted finance app, and desktop tools for real operational needs.
               </p>
               <p>
-                When I&apos;m not coding, you can find me participating in hackathons, learning new technologies, or collaborating with like-minded developers. I&apos;ve won awards in hackathons and participated in state and national-level competitions.
+                I hold a B.Com in Information Technology and enjoy learning by building. I&apos;ve also collaborated on hackathon projects, including a chatbot that won first prize at my college&apos;s Internal Hackathon in 2025.
               </p>
             </div>
 

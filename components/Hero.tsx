@@ -177,6 +177,16 @@ export default function Hero({ isDark }: HeroProps) {
           >
             Get in Touch
           </motion.a>
+          <motion.a
+            href={personalData.resumeLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-outline"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            View Resume
+          </motion.a>
         </motion.div>
 
         {/* Social Links */}

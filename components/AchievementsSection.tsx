@@ -27,9 +27,9 @@ function useCounter(target: number, duration: number = 1500) {
 }
 
 const stats = [
-    { icon: Code2, label: 'Projects Built', value: 6, suffix: '+', color: '#00f3ff' },
-    { icon: Trophy, label: 'Hackathons Won', value: 1, suffix: 'st', color: '#f7df1e' },
-    { icon: Zap, label: 'Technologies', value: 10, suffix: '+', color: '#bc13fe' },
+    { icon: Code2, label: 'Projects Built', value: 6, suffix: '', color: '#00f3ff' },
+    { icon: Trophy, label: 'First-Place Hackathon Award', value: 1, suffix: '', color: '#f7df1e' },
+    { icon: Zap, label: 'Technologies', value: 25, suffix: '+', color: '#bc13fe' },
     { icon: Star, label: 'Competitions', value: 4, suffix: '', color: '#ff00ff' },
 ];
 

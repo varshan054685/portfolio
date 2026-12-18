@@ -13,20 +13,20 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Varshan K | Full-Stack Developer & Data Engineer',
-  description: 'Portfolio of Varshan K, a Full-Stack Developer and Data Engineering specialist proficient in Python, SQL, MERN & PERN stacks, ETL pipelines, and AI integration.',
-  keywords: ['Varshan K', 'Full-Stack Developer', 'Data Engineer', 'Python', 'SQL', 'ETL Pipelines', 'React.js', 'Next.js', 'PostgreSQL', 'MongoDB', 'MERN Stack', 'PERN Stack'],
+  title: 'Varshan K | Full Stack Developer & AI Engineer',
+  description: 'Portfolio of Varshan K, a Full Stack Developer and AI Engineer building web applications, APIs, data workflows, and AI-powered tools with React, Next.js, TypeScript, and Python.',
+  keywords: ['Varshan K', 'Full Stack Developer', 'AI Engineer', 'Python', 'TypeScript', 'React', 'Next.js', 'FastAPI', 'Machine Learning', 'PostgreSQL', 'MongoDB'],
   authors: [{ name: 'Varshan K' }],
   openGraph: {
-    title: 'Varshan K | Full-Stack Developer & Data Engineer',
-    description: 'Full-Stack Developer & Data Engineering specialist crafting scalable applications and data architectures.',
+    title: 'Varshan K | Full Stack Developer & AI Engineer',
+    description: 'Full Stack Developer and AI Engineer building practical applications, APIs, and AI-powered experiences.',
     type: 'website',
     locale: 'en_US',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Varshan K | Full-Stack Developer & Data Engineer',
-    description: 'Full-Stack Developer & Data Engineering specialist crafting scalable applications and data architectures.',
+    title: 'Varshan K | Full Stack Developer & AI Engineer',
+    description: 'Full Stack Developer and AI Engineer building practical applications, APIs, and AI-powered experiences.',
   },
   robots: {
     index: true,
